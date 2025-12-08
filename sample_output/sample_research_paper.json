@@ -1,0 +1,46 @@
+{
+  "source_file": "sample_research_paper.pdf",
+  "title": "Predicting Kidney Damage in Hypertensive Patients Using Machine Learning",
+  "authors": [
+    {
+      "name": "Dr. Siddique Ibrahim S P",
+      "email": "siddique.ibrahim@vitap.ac.in"
+    },
+    {
+      "name": "Venkata Suhas B",
+      "email": "suhas.22bce8332@vitapstudent.ac.in"
+    },
+    {
+      "name": "Karthikeyan Bharadwaj S",
+      "email": "karthikeyan.22bce9112@vitapstudent.ac.in"
+    },
+    {
+      "name": "Naru Jyothika Reddy",
+      "email": "jyothika.22bce8256@vitapstudent.ac.in"
+    },
+    {
+      "name": "Naga Lahari T",
+      "email": "lahari.22bce7250@vitapstudent.ac.in"
+    }
+  ],
+  "abstract": "This research explores the complex relationship between hypertension, adrenal function, and renal health to enhance early detection of kidney damage. By combining traditional renal biomarkers glomerular filtration rate (GFR), serum creatinine, and blood urea nitrogen (BUN) with adrenal hormones (aldosterone and cortisol) and electrolyte ratios (sodium to potassium), we construct a comprehensive machine learning model. Four regression algorithms Linear Regression, Decision Tree, Support Vector Regression, and Random Forest were evaluated, with Random Forest achieving the highest accuracy. Feature selection and hyperparameter tuning identified blood pressure, aldosterone, and electrolyte levels as key predictors. The model demonstrates strong predictive performance, offering a valuable tool for early intervention in hypertensive patients at risk of renal complications.",
+  "keywords": [
+    "hypertension",
+    "kidney damage",
+    "machine learning",
+    "adrenal hormones",
+    "renal biomarkers",
+    "Random Forest",
+    "predictive modeling"
+  ],
+  "detected_sections": {
+    "title_block": "Predicting Kidney Damage in Hypertensive Patients Using Machine Learning",
+    "abstract_block": "Abstract—This research explores the complex relationship between hypertension, adrenal function, and renal health to enhance early detection of kidney damage. By combining traditional renal biomarkers glomerular filtration rate (GFR), serum creatinine, and blood urea nitrogen (BUN) with adrenal hormones (aldosterone and cortisol) and electrolyte ratios (sodium to potassium), we construct a comprehensive machine learning model...",
+    "keywords_block": "Keywords: hypertension, kidney damage, machine learning, adrenal hormones, renal biomarkers, Random Forest, predictive modeling"
+  },
+  "extraction_metadata": {
+    "parser": "pdfplumber",
+    "timestamp": "2025-12-07T19:48:51+05:30",
+    "confidence_notes": "Title extracted successfully; Found 5 author(s); Abstract extracted successfully; Found 7 keyword(s)"
+  }
+}

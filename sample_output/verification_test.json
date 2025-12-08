@@ -1,0 +1,54 @@
+{
+  "source_file": "sample_research_paper.pdf",
+  "title": "Predicting Kidney Damage in Hypertensive Patients",
+  "authors": [
+    {
+      "name": "Andhra Pradesh",
+      "email": "siddique.ibrahim@vitap.ac.in"
+    },
+    {
+      "name": "Engineering School of Computer Science",
+      "email": "suhas.22bce8332@vitapstudent.ac.in"
+    },
+    {
+      "name": "Andhra Pradesh",
+      "email": "karthikeyan.22bce9112@vitapstudent.ac.in"
+    },
+    {
+      "name": "India Amaravati",
+      "email": "jyothika.22bce8256@vitapstudent.ac.in"
+    },
+    {
+      "name": "Andhra Pradesh",
+      "email": "lahari.22bce7250@vitapstudent.ac.in"
+    },
+    {
+      "name": "Engineering School of Computer Science",
+      "email": ""
+    },
+    {
+      "name": "Andhra Pradesh",
+      "email": ""
+    },
+    {
+      "name": "India Amaravati",
+      "email": ""
+    },
+    {
+      "name": "Andhra Pradesh",
+      "email": ""
+    }
+  ],
+  "abstract": "—This research explores the complex relationship pressure also affects how well the kidneys can filter waste between hypertension, adrenal function, and renal health to and can make the blood vessels stiffer and more inflamed, enhance early detection of kidney damage. By combining tradiwhich speeds up kidney damage. tional renal biomarkers glomerular filtration rate (GFR), serum creatinine, and blood urea nitrogen (BUN) with adrenal hormones (aldosterone and cortisol) and electrolyte ratios (sodium The adrenal glands, which sit adjacent to the kidneys, are to potassium), we construct a comprehensive machine learning responsible for maintaining blood pressure and fluid balance model. Four regression algorithms Linear Regression, Decision by secreting hormones. Two of the most important adrenal Tree, Support Vector Regression, and Random Forest were hormones, aldosterone and cortisol, affect sodium retention, evaluated, with Random Forest achieving the highest accuracy. potassium excretion, and vascular tone. Any perturbation in Feature selection and hyperparameter tuning identified blood pressure, aldosterone, and electrolyte levels as key predictors. the concentrations of these hormones",
+  "keywords": [],
+  "detected_sections": {
+    "title_block": "Predicting Kidney Damage in Hypertensive Patients\nUsing Machine Learning\n1Dr. Siddique Ibrahim S P",
+    "abstract_block": "Abstract—This research explores the complex relationship pressure also affects how well the kidneys can filter waste\nbetween hypertension, adrenal function, and renal health to and can make the blood vessels stiffer and more inflamed,\nenhance early detection of kidney damage. By combining tradi-\nwhi",
+    "keywords_block": ""
+  },
+  "extraction_metadata": {
+    "parser": "pdfplumber",
+    "timestamp": "2025-12-07T20:49:40.501499+05:30",
+    "confidence_notes": "Title extracted successfully; Found 9 author(s); Abstract extracted successfully; No keywords detected"
+  }
+}

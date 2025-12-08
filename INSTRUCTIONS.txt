@@ -1,0 +1,178 @@
+PDF RESEARCH PARSER - INSTRUCTIONS
+===================================
+
+QUICK START GUIDE
+-----------------
+
+1. INSTALLATION
+
+   Step 1: Create virtual environment
+   
+   python -m venv venv
+   
+   Step 2: Activate virtual environment
+   
+   Windows:
+   venv\Scripts\activate
+   
+   Linux/Mac:
+   source venv/bin/activate
+   
+   Step 3: Install dependencies
+   
+   pip install -r requirements.txt
+
+
+2. BASIC USAGE
+
+   python main.py --input <pdf_file> --output <json_file>
+   
+   Example:
+   python main.py --input sample_input/sample_research_paper.pdf --output sample_output/output.json
+
+
+3. DEBUG MODE (Optional)
+
+   python main.py --input <pdf_file> --output <json_file> --debug
+   
+   Example:
+   python main.py --input sample_input/sample_research_paper.pdf --output sample_output/output.json --debug
+
+
+4. RUNNING TESTS
+
+   pytest tests/ -v
+
+
+5. DEMO SCRIPTS
+
+   Windows:
+   run_demo.bat
+   
+   Linux/Mac:
+   chmod +x run_demo.sh
+   ./run_demo.sh
+
+
+COMMAND-LINE ARGUMENTS
+----------------------
+
+Required:
+  --input   Path to input PDF file
+  --output  Path to output JSON file
+
+Optional:
+  --debug   Enable debug mode for detailed logging
+
+
+WHAT IT EXTRACTS
+----------------
+
+From research papers, the parser extracts:
+- Title
+- Authors (with email addresses)
+- Abstract
+- Keywords
+
+
+OUTPUT FORMAT
+-------------
+
+The parser creates a JSON file with this structure:
+
+{
+  "source_file": "paper.pdf",
+  "title": "Paper Title",
+  "authors": [
+    {
+      "name": "Author Name",
+      "email": "email@domain.com"
+    }
+  ],
+  "abstract": "Abstract text...",
+  "keywords": ["keyword1", "keyword2"],
+  "detected_sections": {
+    "title_block": "...",
+    "abstract_block": "...",
+    "keywords_block": "..."
+  },
+  "extraction_metadata": {
+    "parser": "pdfplumber",
+    "timestamp": "2025-12-07T19:48:51+05:30",
+    "confidence_notes": "Extraction status"
+  }
+}
+
+
+EXAMPLE USAGE
+-------------
+
+1. Extract from sample paper:
+
+   python main.py --input sample_input/sample_research_paper.pdf --output sample_output/result.json
+
+2. Extract with debug information:
+
+   python main.py --input sample_input/sample_research_paper.pdf --output sample_output/result.json --debug
+
+3. Extract from your own paper:
+
+   python main.py --input your_paper.pdf --output your_output.json
+
+
+TROUBLESHOOTING
+---------------
+
+Error: "No PDF parser available"
+Solution: Install dependencies
+  pip install pdfplumber PyPDF2
+
+Error: "PDF file not found"
+Solution: Check file path is correct
+
+Error: "No text could be extracted"
+Solution: PDF might be scanned (requires OCR) or corrupted
+
+
+PROJECT STRUCTURE
+-----------------
+
+main.py                    - Main application
+parser/                    - Parser package
+  __init__.py             - Package initialization
+  pdf_parser.py           - Core parsing logic
+  regex_patterns.py       - Regex patterns
+  utils.py                - Helper functions
+tests/                     - Test files
+  test_parser.py          - Unit tests
+sample_input/              - Input PDFs
+sample_output/             - Output JSON files
+requirements.txt           - Dependencies
+README.md                  - Full documentation
+README_evaluation.md       - Evaluation notes
+LICENSE                    - MIT License
+
+
+DEPENDENCIES
+------------
+
+- pdfplumber==0.11.0
+- PyPDF2==3.0.1
+- regex==2023.12.25
+- pytest==7.4.3
+
+
+FOR MORE DETAILS
+----------------
+
+See README.md for complete documentation
+See README_evaluation.md for technical details and limitations
+
+
+SUPPORT
+-------
+
+For issues or questions, refer to:
+1. README.md - Complete documentation
+2. README_evaluation.md - Technical evaluation
+3. Debug mode output - Run with --debug flag
